@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=900&size=46&duration=1&pause=100000&color=FFFFFF&background=05050500&center=true&vCenter=true&repeat=false&width=320&height=70&lines=LUNAR" alt="LUNAR" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=15&duration=3200&pause=1600&color=8A8A8A&center=true&vCenter=true&width=520&height=26&lines=Ol%C3%A1.+Eu+sou+Lunar.;Desenvolvedor+Back-end.;Node.js+%C2%B7+Express+%C2%B7+SQL" alt="Olá. Eu sou Lunar." />
+<img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=15&duration=3200&pause=1600&color=8A8A8A&center=true&vCenter=true&width=520&height=26&lines=Ol%C3%A1.+Eu+sou+Lunar.;Desenvolvedor+Roblox+Studio+h%C3%A1+5%2B+anos.;Back-end+com+Node.js+%C2%B7+Express+%C2%B7+SQL" alt="Olá. Eu sou Lunar." />
 
 <br/>
 
@@ -23,7 +23,9 @@
 
 > Rafael, mas por aqui é **Lunar**.
 
-Desenvolvedor **back-end** com **Node.js** e **Express**, construindo APIs e serviços com banco de dados **SQL**.
+Meu trabalho principal é o **Roblox Studio**: são **mais de 5 anos** desenvolvendo jogos e sistemas em **Luau**, de gameplay e combate a inventário, dados do jogador, interface e frameworks próprios.
+
+Fora do Roblox, trabalho com **back-end** em **Node.js** e **Express**, construindo APIs e serviços com banco de dados **SQL**. Também programo em várias outras linguagens, de **TypeScript** e **Python** a **C**, **C++**, **C#**, **Java**, **Kotlin**, **Dart** e **Assembly**.
 
 **Estilo de código**
 
@@ -34,7 +36,18 @@ Desenvolvedor **back-end** com **Node.js** e **Express**, construindo APIs e ser
 
 <br/>
 
-## ✦ &nbsp;Back-end
+## ✦ &nbsp;Roblox &nbsp;<sub><sup>· 5+ anos</sup></sub>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Roblox_Studio-050505?style=for-the-badge&logo=robloxstudio&logoColor=FFFFFF" alt="Roblox Studio" />
+<img src="https://img.shields.io/badge/Luau-050505?style=for-the-badge&logo=lua&logoColor=FFFFFF" alt="Luau" />
+
+</div>
+
+<br/>
+
+## ☾ &nbsp;Back-end
 
 <div align="center">
 
@@ -47,10 +60,11 @@ Desenvolvedor **back-end** com **Node.js** e **Express**, construindo APIs e ser
 
 <br/>
 
-## ☾ &nbsp;Linguagens
+## ✦ &nbsp;Linguagens
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Luau-050505?style=for-the-badge&logo=lua&logoColor=FFFFFF" alt="Luau" />
 <img src="https://img.shields.io/badge/HTML-050505?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-050505?style=for-the-badge&logo=css&logoColor=FFFFFF" alt="CSS" />
 <img src="https://img.shields.io/badge/JavaScript-050505?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
@@ -70,7 +84,7 @@ Desenvolvedor **back-end** com **Node.js** e **Express**, construindo APIs e ser
 
 <br/>
 
-## ✦ &nbsp;Em números
+## ☾ &nbsp;Em números
 
 <div align="center">
 
