@@ -127,19 +127,4 @@ return Lunar
 
 <br/>
 
-## ✦ &nbsp;By the numbers
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LunarDevloper&show_icons=true&include_all_commits=true&count_private=true&bg_color=050505&title_color=FFFFFF&text_color=8A8A8A&icon_color=FFFFFF&border_color=242424&hide_border=false&custom_title=LUNAR%20%2F%20STATS" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LunarDevloper&layout=compact&bg_color=050505&title_color=FFFFFF&text_color=8A8A8A&border_color=242424&hide_border=false&custom_title=TOP%20LANGUAGES" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=LunarDevloper&background=050505&border=242424&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=8A8A8A&dates=8A8A8A&stroke=242424" alt="Streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LunarDevloper&bg_color=050505&color=8A8A8A&line=FFFFFF&point=FFFFFF&area=false&hide_border=false&border_color=242424&title_color=FFFFFF&custom_title=LUNAR%20%2F%20ACTIVITY" alt="Activity graph" />
-
-</div>
-
-<br/>
-
 <p align="center"><sub>☾ &nbsp; <b>LUNAR</b> &nbsp; ✦</sub></p>
